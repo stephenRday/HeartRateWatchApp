@@ -1,0 +1,11 @@
+<!-- <?xml version="1.0"?>-->
+<!--<resources>-->
+<!--    <bitmap id="LauncherIcon" filename="launcher_icon.png"/>-->
+<!--</resources> -->
+
+<!-- <?xml version="1.0"?> -->
+<resources>
+    <bitmap id="LauncherIcon" filename="Heartbeat.png"/>
+    <bitmap id="TopLogo" filename="Heartbeat_transparent.png"/>
+</resources>
+

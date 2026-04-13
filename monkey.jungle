@@ -1,0 +1,9 @@
+# project.manifest = manifest.xml
+# base.barrelPath = .
+# sourcePath = source
+# resourcePath = resources
+# outputPath = bin
+project.manifest = manifest.xml
+sourcePath = source
+resourcePath = resources
+outputPath = bin
